@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+@theme {
+  /* Brand Colors */
+  --color-amz-orange: #FFB000;
+  --color-amz-yellow: #FFCC00;
+  --color-amz-dark: #1A1A1B;
+  --color-amz-cream: #FFF9E5;
+
+  /* Custom Shadow for the buttons */
+  --shadow-solid: 3px 3px 0px 0px #000000;
+}
+
+.btn {
+  @apply bg-amz-orange text-white px-6 py-3 rounded-full font-bold border-2 border-black shadow-solid border-t-0 border-l-0 active:shadow-none transition-all cursor-pointer
+}
+
+.text-amz-dark {
+  color: #4F4D4D;
+}
+.text-amz-black {
+  color: #151515;
+}
+
+.oswald-regular {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html,
+body,
+#root {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*,
+*::before,
+*::after,
+input,
+button,
+textarea,
+select,
+option {
+  font-family: "Oswald", sans-serif;
+}
